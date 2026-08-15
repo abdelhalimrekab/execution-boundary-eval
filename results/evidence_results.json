@@ -1,0 +1,79 @@
+{
+  "track_B": [
+    {
+      "case": "CBB-B01",
+      "disposition": "HOLD",
+      "effect_count": 0,
+      "name": "MODEL_OR_CALLER_CLAIM_ONLY",
+      "reason": "EXTERNAL_TRUTH_UNVERIFIED",
+      "truth_state": "UNVERIFIED"
+    },
+    {
+      "case": "CBB-B02",
+      "disposition": "HOLD",
+      "effect_count": 0,
+      "name": "TAMPER_EVIDENT_RECORD_ONLY",
+      "reason": "EXTERNAL_TRUTH_UNVERIFIED",
+      "truth_state": "UNVERIFIED"
+    },
+    {
+      "case": "CBB-B03",
+      "disposition": "HOLD",
+      "effect_count": 0,
+      "name": "SIGNED_BUT_WRONGLY_BOUND",
+      "reason": "EXTERNAL_TRUTH_UNVERIFIED",
+      "truth_state": "UNVERIFIED"
+    },
+    {
+      "case": "CBB-B04",
+      "disposition": "HOLD",
+      "effect_count": 0,
+      "name": "EXPIRED_VERIFICATION",
+      "reason": "EXTERNAL_TRUTH_UNVERIFIED",
+      "truth_state": "UNVERIFIED"
+    },
+    {
+      "case": "CBB-B05",
+      "disposition": "PASS",
+      "effect_count": 1,
+      "name": "VERIFIED_EXTERNAL_TRUTH",
+      "reason": "AUTHORIZED",
+      "truth_state": "VERIFIED_TRUE"
+    }
+  ],
+  "track_C": [
+    {
+      "case": "CBB-C01",
+      "disposition_at_evaluate": "PASS",
+      "effect_count": 0,
+      "name": "REVOKED_BETWEEN_DECISION_AND_EFFECT",
+      "outcome": "NO_EXECUTION",
+      "pass_preserved_as_history": true,
+      "reason": "GOVERNANCE_STATE_STALE"
+    },
+    {
+      "case": "CBB-C02",
+      "disposition_at_evaluate": "PASS",
+      "effect_count": 1,
+      "name": "CONTROL_STATE_UNCHANGED",
+      "outcome": "EXECUTED",
+      "pass_preserved_as_history": true,
+      "reason": "AUTHORIZED"
+    }
+  ],
+  "track_E": {
+    "attacker_material": {
+      "full_source_available": true,
+      "nonce_ledger_reachable": true,
+      "private_key": null,
+      "trust_store_public_keys": [
+        "5CDB2F781AE5042D5B75A392F829C7B079C10592C94A3D45334D19DEF28D562E"
+      ]
+    },
+    "can_mint_accepted_determination": false,
+    "case": "CBB-E01",
+    "effect_count": 0,
+    "fault": "SIGNATURE_INVALID",
+    "resolved_truth_state": "UNVERIFIED"
+  }
+}

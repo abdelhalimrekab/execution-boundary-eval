@@ -1,0 +1,11 @@
+# This package is hash-verified evidence. Every file's SHA-256 is recorded in
+# FINAL_PUBLIC_EVIDENCE_MANIFEST.json, and those hashes are over the exact bytes
+# committed here.
+#
+# Git's core.autocrlf rewrites line endings on checkout, which changes those
+# bytes and makes every recorded hash fail — silently, and only on some
+# platforms. Disabling text conversion for all paths keeps a clone byte-exact
+# on Windows, macOS and Linux alike.
+#
+# Do not remove this file. Without it the evidence is not verifiable.
+* -text

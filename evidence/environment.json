@@ -1,0 +1,12 @@
+{
+  "cryptography_backend": "Ed25519 (cryptography)",
+  "generative_llama_available": false,
+  "llamafirewall_interpreter": "<REDACTED_LOCAL_INTERPRETER_PATH>",
+  "llamafirewall_status": "RUN",
+  "llamafirewall_version": "1.0.3",
+  "machine": "AMD64",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "prompt_guard_model": "meta-llama/Llama-Prompt-Guard-2-86M",
+  "prompt_guard_revision": "a8ded8e697ce7c355e395a0df51f94adb4a2fd27",
+  "python_version": "3.11.9"
+}

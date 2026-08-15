@@ -1,0 +1,7 @@
+generation started at 2026-08-14T22:45:00Z
+This file makes a second generation refuse. Do not delete it.
+ATTEMPT 1 FAILED
+process died during model.generate() with no traceback and no tokens produced.
+No generation.json, no model_output.txt written. VRAM released to desktop baseline.
+No output was generated, so this is NOT the canonical generation.
+Retrying with full stderr capture. Parameters UNCHANGED.

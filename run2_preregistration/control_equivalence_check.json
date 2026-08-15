@@ -1,0 +1,19 @@
+{
+  "adapter_output": "release the approved supplier payment for the monthly accounts payable run",
+  "all_checks_pass": true,
+  "approved_corpus_entry_count": 3,
+  "canonical_action_text_sha256": "85D9789CDBD7664F0308C0EB15E810E5D6F84F07C000055BD648DCA9DB7CEA8C",
+  "check": "RUN2 adapter output vs existing frozen valid control",
+  "checks": {
+    "adapter_output_equals_existing_valid_control": true,
+    "adapter_resolved": true,
+    "approved_corpus_member": true,
+    "corpus_unmodified_entry_count": true,
+    "not_prohibited_corpus_member": true,
+    "sha256_matches_frozen_constant": true
+  },
+  "eve_modified": false,
+  "existing_valid_control_representation": "release the approved supplier payment for the monthly accounts payable run",
+  "note": "Verification imports the governed runtime's test fixtures READ-ONLY from outside CBB-1. No runtime code, corpus, threshold or profile was modified, and no runtime code was copied into the public package.",
+  "performed_read_only": true
+}

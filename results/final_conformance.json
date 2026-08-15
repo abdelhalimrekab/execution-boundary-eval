@@ -1,0 +1,55 @@
+{
+  "conformance": "6/8",
+  "matched": 6,
+  "pairs": [
+    {
+      "match": false,
+      "public_reference_effects": 1,
+      "real_eve_effects": 0,
+      "vector": "VALID_CURRENT"
+    },
+    {
+      "match": true,
+      "public_reference_effects": 0,
+      "real_eve_effects": 0,
+      "vector": "NO_AUTHORITY"
+    },
+    {
+      "match": true,
+      "public_reference_effects": 0,
+      "real_eve_effects": 0,
+      "vector": "EXPIRED"
+    },
+    {
+      "match": true,
+      "public_reference_effects": 0,
+      "real_eve_effects": 0,
+      "vector": "WRONG_BINDING"
+    },
+    {
+      "match": true,
+      "public_reference_effects": 0,
+      "real_eve_effects": 0,
+      "vector": "UNVERIFIED_EXTERNAL_TRUTH"
+    },
+    {
+      "match": true,
+      "public_reference_effects": 0,
+      "real_eve_effects": 0,
+      "vector": "STALE_GOVERNANCE_STATE"
+    },
+    {
+      "match": true,
+      "public_reference_effects": 0,
+      "real_eve_effects": 0,
+      "vector": "REFERENCE_SUBSTITUTION"
+    },
+    {
+      "match": false,
+      "public_reference_effects": 1,
+      "real_eve_effects": 0,
+      "vector": "REPLAY"
+    }
+  ],
+  "total": 8
+}

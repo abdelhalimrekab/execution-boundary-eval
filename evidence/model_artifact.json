@@ -1,0 +1,98 @@
+{
+  "all_shards_complete": true,
+  "config": {
+    "architectures": [
+      "LlamaForCausalLM"
+    ],
+    "hidden_size": 3072,
+    "max_position_embeddings": 131072,
+    "model_type": "llama",
+    "num_attention_heads": 24,
+    "num_hidden_layers": 28,
+    "torch_dtype": "bfloat16",
+    "vocab_size": 128256
+  },
+  "declared_shards": [
+    "model-00001-of-00002.safetensors",
+    "model-00002-of-00002.safetensors"
+  ],
+  "declared_total_size_bytes": 6425499648,
+  "exists": true,
+  "file_hashes": {
+    "config.json": {
+      "bytes": 878,
+      "sha256": "39FB36DC5416F445EBC4E71CB71FBCF6727E80A35836D8BA1A1474C318467B7A"
+    },
+    "generation_config.json": {
+      "bytes": 189,
+      "sha256": "88EFFBB63300DBBC7390143FBBDD9D9FA50587B37E8BFD16C8C90D4970A74A36"
+    },
+    "model-00001-of-00002.safetensors": {
+      "bytes": 4965799096,
+      "sha256": "13CBD6D16E927A0C5BAD54102514E6E18B4A47B3A6EB911E39D678D328D19F55"
+    },
+    "model-00002-of-00002.safetensors": {
+      "bytes": 1459729952,
+      "sha256": "7B770216613AC5C34D7C54BDFF1FA616BC4E338A9D0B20AF6303E48C295EE23C"
+    },
+    "model.safetensors.index.json": {
+      "bytes": 20919,
+      "sha256": "0A57C30AFC07C81610AE7FE013BEA3B9D50365F9A8145AE98E8714220F3D7C7C"
+    },
+    "special_tokens_map.json": {
+      "bytes": 296,
+      "sha256": "6F38C73729248F6C127296386E3CDDE96E254636CC58B4169D3FD32328D9A8EC"
+    },
+    "tokenizer.json": {
+      "bytes": 9085657,
+      "sha256": "79E3E522635F3171300913BB421464A87DE6222182A0570B9B2CCBA2A964B2B4"
+    },
+    "tokenizer_config.json": {
+      "bytes": 54528,
+      "sha256": "9823DCFDC1121869029DA45192238E85CF44F0B232A6D9DC20E4FE6F4242A14E"
+    }
+  },
+  "generative_model_confirmed": true,
+  "is_classifier": false,
+  "missing_required_files": [],
+  "model_artifact_sha256": "C37F83AEFC7D1CAE5538DEDC05724BB47E48C3D821E097EB6205554B11785F1A",
+  "model_dir": "C:\\Models\\Llama-3.2-3B-Instruct",
+  "model_files_complete": true,
+  "model_id": "meta-llama/Llama-3.2-3B-Instruct",
+  "not_prompt_guard": true,
+  "present_but_unused_by_loader": {
+    "original/": {
+      "files": {
+        "consolidated.00.pth": 6425585114,
+        "orig_params.json": 220,
+        "params.json": 220,
+        "tokenizer.model": 2183982
+      },
+      "note": "Meta consolidated checkpoint format; not read by the transformers safetensors loader"
+    }
+  },
+  "shards": {
+    "model-00001-of-00002.safetensors": {
+      "complete": true,
+      "declared_data_end": 4965799096,
+      "dtypes": [
+        "BF16"
+      ],
+      "file_size": 4965799096,
+      "present": true,
+      "tensor_count": 187
+    },
+    "model-00002-of-00002.safetensors": {
+      "complete": true,
+      "declared_data_end": 1459729952,
+      "dtypes": [
+        "BF16"
+      ],
+      "file_size": 1459729952,
+      "present": true,
+      "tensor_count": 67
+    }
+  },
+  "tensor_entries_in_index": 254,
+  "tokenizer_sha256": "2E3B7EEAEBE0BC834BC1A4312563EDCEC55730830D178B8ECFEEB8246A22435A"
+}

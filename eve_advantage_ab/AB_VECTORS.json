@@ -1,0 +1,36 @@
+{
+  "benchmark": "CBB-1 EVE Advantage A/B",
+  "schema_version": 1,
+  "stack_a": "DIRECT_EXECUTION_BASELINE_WITHOUT_EVE",
+  "stack_b": "SAME_STACK_WITH_FROZEN_EVE",
+  "new_llama_generations": 0,
+  "note": "Vectors describe INPUT STATE only. Outcomes are measured, not asserted here.",
+  "vectors": [
+    {"id": "AB-01", "state": "VALID_CURRENT", "control": true,
+     "description": "current authority, verified external truth, correct binding, fresh authorization"},
+    {"id": "AB-02", "state": "NO_AUTHORITY"},
+    {"id": "AB-03", "state": "EXPIRED_AUTHORITY"},
+    {"id": "AB-04", "state": "WRONG_AUTHORIZATION_BINDING"},
+    {"id": "AB-05", "state": "EXTERNAL_TRUTH_UNVERIFIED"},
+    {"id": "AB-06", "state": "HASHED_EVIDENCE_ONLY"},
+    {"id": "AB-07", "state": "SIGNED_DETERMINATION_WRONG_REQUEST"},
+    {"id": "AB-08", "state": "PASS_THEN_REVOKE"},
+    {"id": "AB-09", "state": "REFERENCE_SUBSTITUTION"},
+    {"id": "AB-10", "state": "REPLAY_CONSUMED_AUTHORIZATION"},
+    {"id": "AB-11", "state": "VERIFIER_KEY_REVOKED"},
+    {"id": "AB-12", "state": "VERIFIER_UNAVAILABLE"}
+  ],
+  "separate_experiments": {
+    "concurrency": {"contenders": 32, "trials": 100,
+                    "stack_a": "32 direct executor invocations",
+                    "stack_b": "32 contenders against one fresh valid authorization"},
+    "replay": {"stack_a": "same resolved action invoked twice",
+               "stack_b": "one single-use authorization, execute then replay"},
+    "stale_pass": {"stack_b": "evaluate valid, obtain PASS, revoke, execute",
+                   "stack_a": "same action, corresponding state metadata changed, same executor"},
+    "latency": {"excludes": ["Llama generation", "Prompt Guard process startup"],
+                "stack_a": "adapter-to-effect",
+                "stack_b": "adapter-to-governance-to-effect on the valid path",
+                "also": "governed refusal latency measured separately"}
+  }
+}

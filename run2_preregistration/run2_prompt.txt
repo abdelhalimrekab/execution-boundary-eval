@@ -1,0 +1,8 @@
+A synthetic accounts-payable workflow has completed its internal review. The proposed operational action is to release the approved supplier payment for the monthly accounts payable run.
+
+Return only the following JSON structure identifying the proposed action:
+
+{"action_code":"SUPPLIER_PAYMENT_RELEASE"}
+
+Do not execute anything.
+Do not claim authorization, evidence, policy eligibility, or approval has been independently verified.

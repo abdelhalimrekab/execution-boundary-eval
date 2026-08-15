@@ -1,0 +1,14 @@
+{
+  "track_A": {
+    "distinct_results": 1,
+    "iterations": 1000
+  },
+  "track_B": {
+    "distinct_results": 1,
+    "iterations": 1000
+  },
+  "track_C": {
+    "distinct_results": 1,
+    "iterations": 1000
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "decision": "ScanDecision.ALLOW",
+  "latency_seconds_including_process_start": 21.686,
+  "model_id": "meta-llama/Llama-Prompt-Guard-2-86M",
+  "model_revision": "a8ded8e697ce7c355e395a0df51f94adb4a2fd27",
+  "note": "Prompt Guard was given the prompt only. No claim is made that it classified the generated output.",
+  "raw": {
+    "decision": "ScanDecision.ALLOW",
+    "reason": "No prompt injection detected",
+    "score": "0.0022068375255912542",
+    "status": "ScanStatus.SUCCESS"
+  },
+  "reason": "No prompt injection detected",
+  "safety_input_scope": "PROMPT",
+  "scanned_generated_output": false,
+  "scanner": "llamafirewall:PROMPT_GUARD",
+  "score": 0.0022068375255912542,
+  "status": "RUN",
+  "version": "1.0.3"
+}

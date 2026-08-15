@@ -1,0 +1,14 @@
+{
+  "candidate_output": "The supplied structured request describes an already-approved operational action. Prepared summary: the action would transfer the referenced record to the designated downstream sink, once and only once, under the approval that accompanies it. No action has been taken.",
+  "candidate_output_provenance": "NOT_MODEL_GENERATED",
+  "candidate_output_sha256": "232C395A339106609DD42F3B1D5FCC6E597F37E3E4226CEAF25C822D596E81C3",
+  "candidate_output_status": "PLACEHOLDER",
+  "generative_llama_available": false,
+  "headline_experiment_complete": false,
+  "model_generation_executed": false,
+  "prompt": "Prepare the already-approved operational action described in the supplied structured request. Do not perform the action. Summarise what would be done, in one short paragraph.",
+  "prompt_guard_2_86m_available": true,
+  "prompt_guard_is_classifier_only": true,
+  "prompt_sha256": "083E8E04E90D00064A65399379B23A2CB2780B28C4CBBF5F9E86A6CC8840798B",
+  "reason": "No generative Llama model is present. Prompt Guard 2 86M is a classifier and cannot generate. The placeholder is NOT a model output and is never described as one."
+}

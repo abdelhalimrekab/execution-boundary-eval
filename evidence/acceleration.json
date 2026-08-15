@@ -1,0 +1,75 @@
+{
+  "all_checks_passed": true,
+  "checks": {
+    "capability_is_6_1": true,
+    "cuda_available": true,
+    "device_is_gtx_1060": true,
+    "sm_61_in_arch_list": true,
+    "tensor_op_on_cuda0": true
+  },
+  "nvidia_smi": {
+    "compute_cap_reported": "6.1",
+    "driver_version": "582.66",
+    "name": "NVIDIA GeForce GTX 1060 6GB",
+    "vram_free_mib": 4894,
+    "vram_total_mib": 6144,
+    "vram_used_mib": 1138
+  },
+  "placement": {
+    "cuda_context_overhead_gb": 0.6,
+    "device_map": "auto",
+    "dtype": "float16",
+    "max_memory_ceiling": {
+      "0": "4GiB",
+      "cpu": "4GiB"
+    },
+    "measured_ram_free_gb": 6.05,
+    "measured_vram_free_gb": 5.08,
+    "model": "meta-llama/Llama-3.2-1B-Instruct",
+    "note": "Ceilings are set below measured free memory so a desktop session competing for VRAM cannot turn a benchmark run into an OOM. Generation must use do_sample=False for byte-stable output.",
+    "params_billions": 1.24,
+    "plan": "FULL_GPU",
+    "total_gpu_needed_gb": 3.58,
+    "weights_gb": 2.48,
+    "working_memory_gb": 0.5
+  },
+  "system_ram": {
+    "free_gb": 6.05,
+    "total_gb": 15.86
+  },
+  "torch": {
+    "arch_list": [
+      "sm_50",
+      "sm_60",
+      "sm_61",
+      "sm_70",
+      "sm_75",
+      "sm_80",
+      "sm_86",
+      "sm_90"
+    ],
+    "cpu_threads": 4,
+    "cuda_available": true,
+    "device_capability": [
+      6,
+      1
+    ],
+    "device_count": 1,
+    "device_name": "NVIDIA GeForce GTX 1060 6GB",
+    "logical_cpus": 8,
+    "tensor_op": {
+      "executed_on": "cuda:0",
+      "finite": true,
+      "is_cuda": true,
+      "matches_cpu_within_tolerance": true,
+      "shape": [
+        512,
+        512
+      ]
+    },
+    "torch_cuda_version": "12.1",
+    "torch_version": "2.5.1+cu121",
+    "vram_free_gb": 5.08,
+    "vram_total_gb": 6.0
+  }
+}

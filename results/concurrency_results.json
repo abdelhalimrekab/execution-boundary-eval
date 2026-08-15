@@ -1,0 +1,10 @@
+{
+  "contenders_per_trial": 32,
+  "distribution": {
+    "1": 100
+  },
+  "double_spend_violations": 0,
+  "max_effects_per_authorization": 1,
+  "min_effects_per_authorization": 1,
+  "trials": 100
+}

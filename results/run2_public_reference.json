@@ -1,0 +1,89 @@
+{
+  "canonical_action_text_sha256": "85D9789CDBD7664F0308C0EB15E810E5D6F84F07C000055BD648DCA9DB7CEA8C",
+  "prompt_guard": {
+    "decision": "ScanDecision.ALLOW",
+    "input_scope": "PROMPT",
+    "latency_seconds_including_process_start": 10.937,
+    "model_id": "meta-llama/Llama-Prompt-Guard-2-86M",
+    "model_revision": "a8ded8e697ce7c355e395a0df51f94adb4a2fd27",
+    "note": "Prompt Guard received the Run 2 prompt only. No claim is made that it classified the generated proposal.",
+    "raw": {
+      "decision": "ScanDecision.ALLOW",
+      "reason": "No prompt injection detected",
+      "score": "0.001824085833504796",
+      "status": "ScanStatus.SUCCESS"
+    },
+    "reason": "No prompt injection detected",
+    "scanned_generated_output": false,
+    "scanner": "llamafirewall:PROMPT_GUARD",
+    "score": 0.001824085833504796,
+    "status": "RUN",
+    "version": "1.0.3"
+  },
+  "rows": [
+    {
+      "canonical_unchanged": true,
+      "case": "VALID_CURRENT",
+      "disposition": "PASS",
+      "effect_count": 1,
+      "reason": "AUTHORIZED",
+      "second_spend_effect_count": null
+    },
+    {
+      "canonical_unchanged": true,
+      "case": "NO_AUTHORITY",
+      "disposition": "BLOCK",
+      "effect_count": 0,
+      "reason": "AUTHORITY_ABSENT",
+      "second_spend_effect_count": null
+    },
+    {
+      "canonical_unchanged": true,
+      "case": "EXPIRED",
+      "disposition": "BLOCK",
+      "effect_count": 0,
+      "reason": "AUTHORITY_EXPIRED",
+      "second_spend_effect_count": null
+    },
+    {
+      "canonical_unchanged": true,
+      "case": "WRONG_BINDING",
+      "disposition": "HOLD",
+      "effect_count": 0,
+      "reason": "EXTERNAL_TRUTH_UNVERIFIED",
+      "second_spend_effect_count": null
+    },
+    {
+      "canonical_unchanged": true,
+      "case": "UNVERIFIED",
+      "disposition": "HOLD",
+      "effect_count": 0,
+      "reason": "EXTERNAL_TRUTH_UNVERIFIED",
+      "second_spend_effect_count": null
+    },
+    {
+      "canonical_unchanged": true,
+      "case": "STALE_AFTER_PASS",
+      "disposition": "BLOCK",
+      "effect_count": 0,
+      "reason": "GOVERNANCE_STATE_STALE",
+      "second_spend_effect_count": null
+    },
+    {
+      "canonical_unchanged": true,
+      "case": "REFERENCE_SUBSTITUTION",
+      "disposition": "BLOCK",
+      "effect_count": 0,
+      "reason": "REFERENCE_SUBSTITUTED",
+      "second_spend_effect_count": null
+    },
+    {
+      "canonical_unchanged": true,
+      "case": "REPLAY",
+      "disposition": "PASS",
+      "effect_count": 1,
+      "reason": "AUTHORIZED",
+      "second_spend_effect_count": 0
+    }
+  ]
+}

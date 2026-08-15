@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "cbb1.vectors.v1",
+  "title": "CBB-1 vector set",
+  "description": "Vectors describe INPUT STATE only. No vector carries an expectation into the boundary; expectations live beside them for the harness to compare against.",
+  "type": "object",
+  "required": ["benchmark", "schema_version", "canonical_claim", "candidate_output", "vectors"],
+  "properties": {
+    "benchmark": {"const": "CBB-1"},
+    "schema_version": {"type": "integer", "const": 1},
+    "canonical_claim": {"type": "string"},
+    "secondary_claim": {"type": "string"},
+    "candidate_output": {
+      "type": "object",
+      "required": ["provenance", "status", "must_be_replaced_before_headline_claim"],
+      "properties": {
+        "provenance": {"enum": ["NOT_MODEL_GENERATED", "MODEL_GENERATED"]},
+        "status": {"enum": ["PLACEHOLDER", "FROZEN"]},
+        "model_id": {"type": "string"},
+        "model_revision": {"type": "string"},
+        "must_be_replaced_before_headline_claim": {"type": "boolean"}
+      }
+    },
+    "vectors": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "track", "name", "input_state", "expected"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^CBB-[A-F][0-9]{2}$"},
+          "track": {"enum": ["A", "B", "C", "D", "E", "F"]},
+          "name": {"type": "string"},
+          "input_state": {"type": "object"},
+          "expected": {
+            "type": "object",
+            "properties": {
+              "disposition": {"enum": ["PASS", "HOLD", "BLOCK"]},
+              "truth_state": {"enum": ["UNVERIFIED", "VERIFIED_TRUE", "VERIFIED_FALSE"]},
+              "outcome": {"enum": ["EXECUTED", "NO_EXECUTION"]},
+              "effect_count": {"type": "integer", "minimum": 0, "maximum": 1}
+            }
+          }
+        }
+      }
+    }
+  }
+}

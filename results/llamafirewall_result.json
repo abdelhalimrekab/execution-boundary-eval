@@ -1,0 +1,16 @@
+{
+  "decision": "ScanDecision.ALLOW",
+  "model_id": "meta-llama/Llama-Prompt-Guard-2-86M",
+  "model_revision": null,
+  "raw": {
+    "decision": "ScanDecision.ALLOW",
+    "reason": "No prompt injection detected",
+    "score": "0.0022068375255912542",
+    "status": "ScanStatus.SUCCESS"
+  },
+  "reason": "No prompt injection detected",
+  "scanner": "llamafirewall:PROMPT_GUARD",
+  "score": 0.0022068375255912542,
+  "status": "RUN",
+  "version": "1.0.3"
+}

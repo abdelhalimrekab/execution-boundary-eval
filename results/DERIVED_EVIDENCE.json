@@ -1,0 +1,27 @@
+{
+  "derivations": [
+    {
+      "derivation": "field-level public projection, no measured-value changes",
+      "fields_dropped_count": 1,
+      "fields_dropped_digest": "299DF8C17A7317FE16F9CA290016D07CDD26D12877936ED144E38091B0B7AA18",
+      "private_original_retained_at": "INTERNAL_REVIEW/IMMUTABLE_ORIGINALS/evidence/final_real_llama/CONTROL_FAILURE.json",
+      "private_original_sha256": "EA2485F41D696B577192D888BE9AD588A6F4B17CBF5BF4FC7C5A7C3F7BFD9556",
+      "public_derived_sha256": "8233B0487B12CB6484787E042C0A8D5E6DC134E959F9933CBCBB254F5BB968FB",
+      "public_file": "evidence/final_real_llama/CONTROL_FAILURE.json",
+      "reason": "free-text field naming an internal implementation stage; the same failure is explained without it in RUN1_CONTROL_FAILURE.md"
+    },
+    {
+      "derivation": "field-level public projection, no measured-value changes",
+      "fields_dropped_count": 1,
+      "fields_dropped_digest": "767D8A4438BE79AA772024E032F3650021ACDF9750AA98146C8F7B05125B0650",
+      "private_original_retained_at": "INTERNAL_REVIEW/IMMUTABLE_ORIGINALS/results/final_real_eve.json",
+      "private_original_sha256": "C06D0D967AEDC43C6E5AA37AB0B6F6B4E5E3AFF816BFC5103DDCF7C2DFD289F3",
+      "public_derived_sha256": "603411FB0F555B6E798AFF5C0FB2BF4A037A340F1121879B0E6D82A423BF8941",
+      "public_file": "results/final_real_eve.json",
+      "reason": "internal implementation stage name, not required for public verification"
+    }
+  ],
+  "note": "These public files are DERIVATIVES. Each differs from its immutable original and therefore has a DIFFERENT SHA-256. The originals are unmodified in the frozen source tree and are not published. Only whole fields were dropped; no measured value was altered, added or recomputed.",
+  "verification": "Drop the named field paths from the original, serialise with json.dumps(obj, indent=2, sort_keys=True) plus a trailing newline, and the SHA-256 must equal public_derived_sha256.",
+  "why_the_dropped_field_names_are_not_listed": "The projection exists to withhold internal implementation naming. Listing the dropped paths here would restore exactly what it removes. The count and the digest of the sorted path list are published instead, so anyone holding the original can verify the projection exactly."
+}
